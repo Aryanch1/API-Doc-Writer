@@ -7,3 +7,5 @@ Writes clear API documentation from endpoints or code: purpose, auth, parameters
 Use the `/api-doc-writer` command followed by the details the skill needs, or say "Document this API" or "Write docs for these endpoints".
 
 Created by Aryanmouli Cherupalli.
+
+A Claude skill by Aryanmouli Cherupalli.
